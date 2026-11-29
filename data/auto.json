@@ -27,28 +27,6 @@
   "added": "2026-11-27"
  },
  {
-  "id": "abbott-field-service-core-lab-co-op-ontario",
-  "company": "Abbott",
-  "role": "Field Service – Core Lab, Co-op",
-  "loc": "Ontario",
-  "country": "Canada",
-  "terms": [],
-  "deadline": "",
-  "posted": "",
-  "url": "https://coawp.com/go/a20c2bd4-3bd6-44f6-b681-117616f8950c?from=github-engineering",
-  "check": false,
-  "usp": false,
-  "cat": "Design",
-  "source": "GitHub list: coawp Canadian Engineering Internships 2027 (auto)",
-  "note": "Remote",
-  "yr": "ok",
-  "yrwhy": "Found automatically: check the posting for year requirements.",
-  "pick": 2,
-  "pickwhy": "Auto-flagged: core mechanical role in the GTA/Hamilton. Read the posting to confirm.",
-  "auto": true,
-  "added": "2026-11-26"
- },
- {
   "id": "honeywell-bachelors-field-service-technician-intern-ottawa-on",
   "company": "Honeywell",
   "role": "Bachelors Field Service Technician, Intern",
