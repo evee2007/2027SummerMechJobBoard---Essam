@@ -31,6 +31,27 @@ GRAD = re.compile(
 GRAD_LATER = re.compile(r"\b(20\d\d)\s*(?:or|and)\s*(?:later|after|beyond)", re.I)
 
 
+SUMMER = re.compile(
+    r"summer\s*(?:term\s*)?(?:of\s*)?2027|2027\s*summer|summer\s*(?:term|session|internship|co-?op|student|intern)|"
+    r"\b(?:may|june)\s*(?:\d{1,2},?\s*)?2027|\b(?:may|june)\s*(?:to|-|–|through|until)\s*(?:august|aug|september|sept)|"
+    r"spring\s*/\s*summer|summer\s*/\s*fall|summer\b", re.I)
+OFF_TERM = re.compile(
+    r"\b(?:winter|fall|autumn)\s*(?:term\s*)?(?:of\s*)?20(?:26|27)\b|\bspring\s*(?:term\s*)?2027\b|"
+    r"\b(?:january|jan\.?)\s*(?:\d{1,2},?\s*)?2027\b|\b(?:september|sept\.?)\s*(?:\d{1,2},?\s*)?2026\b|"
+    r"\bstarting (?:in )?(?:january|september)\b|\b(?:january|september) (?:start|intake)\b", re.I)
+
+
+def find_offterm(text, title=""):
+    """A snippet if the posting only mentions non-summer terms, else ''."""
+    if SUMMER.search(title) or SUMMER.search(text):
+        return ""
+    m = OFF_TERM.search(title)
+    if m:
+        return "title says " + m.group(0)
+    m = OFF_TERM.search(text)
+    return _snip(text, m) if m else ""
+
+
 def _get(url, accept="text/html,application/json"):
     req = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0 (compatible; mech-board/1.0)", "Accept": accept})
@@ -128,12 +149,15 @@ def check(jobs, cache):
             done += 1
             try:
                 text = page_text(url)
-                c = {"checked": today.isoformat(), "read": len(text) > 800, "hit": find_requirement(text)}
+                c = {"checked": today.isoformat(), "read": len(text) > 800, "hit": find_requirement(text),
+                     "term": find_offterm(text, j["role"])}
             except Exception as e:
                 c = {"checked": today.isoformat(), "read": False, "hit": "", "error": str(e)[:120],
                      "gone": bool(re.search(r"HTTP Error (?:404|410)", str(e)))}
             cache[url] = c
         j["gone"] = bool(c and c.get("gone"))
+        off = (c or {}).get("term") or find_offterm("", j["role"])
+        j["offterm"] = ("Not a summer term: " + off) if off else ""
         if c and c.get("hit") and not j.get("yr_manual"):
             j["yr"] = "no"
             j["yrwhy"] = "The posting asks for more than 2nd year: " + c["hit"]
