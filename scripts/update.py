@@ -11,6 +11,7 @@ and rebuilds index.html.
 """
 import datetime as dt
 import json
+import os
 import re
 import sys
 import urllib.request
@@ -20,9 +21,24 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 TODAY = dt.date.today().isoformat()
 
+RAW = "https://raw.githubusercontent.com/"
 SOURCES = {
-    "coawp": "https://raw.githubusercontent.com/coawp-com/Canadian-Engineering-Internships-2027/main/README.md",
-    "simplify": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
+    # Canada
+    "coawp": RAW + "coawp-com/Canadian-Internships-2027/main/listings.json",
+    "coawp-eng": RAW + "coawp-com/Canadian-Engineering-Internships-2027/main/README.md",
+    "canada-coop": RAW + "Tooonnnnyyy/canada-coop-internships-2027/main/data/roles.json",
+    # US (and some Canada)
+    "simplify": RAW + "SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
+    "tracker05": RAW + "Tracker05/mechanical-engineering-internships/main/data/internships.csv",
+    "thebargon": RAW + "thebargon/2027-Mechanical-Engineering-Internships/main/data/listings.json",
+}
+NAMES = {
+    "coawp": "GitHub list: coawp Canadian Internships 2027 (auto)",
+    "coawp-eng": "GitHub list: coawp Canadian Engineering Internships 2027 (auto)",
+    "canada-coop": "GitHub list: Canada Co-op & Internships 2027 (auto)",
+    "simplify": "GitHub list: SimplifyJobs Summer 2027 (auto)",
+    "tracker05": "GitHub list: Tracker05 Mechanical Engineering Internships (auto)",
+    "thebargon": "GitHub list: thebargon 2027 Mechanical Engineering Internships (auto)",
 }
 
 MECH = re.compile(
@@ -39,7 +55,8 @@ NOT_MECH = re.compile(
     r"electrical eng(?!.*mechanical)|power eng|biomedical|pharma|clinical|nurs|"
     r"ph\.?d|master|mba|graduate|new grad|senior|architect(?!ural)|"
     r"electronic|digital|physical design|circuit|\bic\b|fpga|dsp|pcb|layout|research|scientist|"
-    r"perception|learning|developer|product manag|analytics|audio|lending|insurance",
+    r"perception|learning|developer|product manag|analytics|audio|lending|insurance|"
+    r"writer|estimat|coordinator|programme|recruit|ux|ui design|user experience",
     re.I)
 # the US list (SimplifyJobs) is mostly software and electronics, so it needs a clearly mechanical title
 US_MECH = re.compile(
@@ -51,10 +68,12 @@ GTA = re.compile(
     r"woodbridge|richmond hill|oakville|burlington|milton|pickering|ajax|whitby|oshawa|newmarket|"
     r"aurora|stouffville|bolton|caledon|georgetown|hamilton|stoney creek|ancaster|^ontario$", re.I)
 STOP = {"intern", "internship", "co", "op", "coop", "summer", "2027", "bachelors", "bachelor", "the",
-        "and", "of", "for", "student", "students", "engineering", "eng", "engineer", "position", "term"}
+        "and", "of", "for", "student", "students", "engineering", "eng", "engineer", "position", "term",
+        "may", "june", "january", "september", "spring", "fall", "winter", "2026", "2028", "program",
+        "bachelors", "undergraduate", "university", "hybrid", "onsite", "on", "site", "remote", "in", "a"}
 WRONG_TERM = re.compile(r"\b(fall|winter)\b(?!.*summer)", re.I)
 NON_US = re.compile(r"\bUK\b|United Kingdom|Ireland|India|Germany|Mexico|China|Japan|Israel|Poland")
-ONTARIO = re.compile(r",\s*ON\b|ontario", re.I)
+ONTARIO = re.compile(r",\s*ON\b|ontario(?!,?\s*(?:CA\b|California))", re.I)
 US_STATE = re.compile(r",\s*[A-Z]{2}(,\s*(USA|US|United States))?$|\bUSA\b|United States|Remote in USA")
 
 CATS = [
@@ -110,17 +129,23 @@ def city(loc):
     return norm(re.split(r"[,/]", loc)[0])
 
 
+def co_key(c):
+    return norm(re.split(r"[\s,(/]", c.strip())[0])
+
+
 def same(a, b):
-    if norm(a["company"]) != norm(b["company"]):
+    if co_key(a["company"]) != co_key(b["company"]):
         return False
     ca, cb = city(a["loc"]), city(b["loc"])
     if ca and cb and ca != cb and "ontario" not in (ca, cb):
         return False
     ta, tb = tokens(a["role"]), tokens(b["role"])
+    same_city = bool(ca and ca == cb)
     if not ta or not tb:
-        return False
+        return same_city  # e.g. "INTERN" vs "Engineering Intern" at the same plant
     small = min(len(ta), len(tb))
-    return (small >= 2 and (ta <= tb or tb <= ta)) or len(ta & tb) / len(ta | tb) >= 0.6
+    subset = ta <= tb or tb <= ta
+    return (subset and (small >= 2 or same_city)) or len(ta & tb) / len(ta | tb) >= 0.6
 
 
 def is_mech(title):
@@ -181,6 +206,98 @@ def from_coawp(md):
     return out
 
 
+def summer_ok(terms):
+    """True unless the role clearly runs only outside summer 2027."""
+    terms = [t for t in terms if t]
+    return not terms or any(re.search(r"summer|spring 2027|2027$", t, re.I) for t in terms)
+
+
+def place(locs):
+    """Pick Ontario locations first, then US ones. Returns (loc, country) or None."""
+    on = [l.replace(", Canada", "") for l in locs if ONTARIO.search(l)]
+    if on:
+        return " / ".join(on[:3]), "Canada"
+    if any(re.fullmatch(r"\s*(Canada|Remote,? Canada|Remote \(Canada\))\s*", l, re.I) for l in locs):
+        return "Canada (location not stated)", "Canada"
+    us = [re.sub(r",\s*(United States|USA|US)$", "", l) for l in locs
+          if "Canada" not in l and not NON_US.search(l) and (US_STATE.search(l) or "United States" in l or l in ("Remote", "SF", "NYC"))]
+    if us and not any(re.search(r"Canada|, (BC|QC|AB|MB|NS|NB|SK)\b", l) for l in locs):
+        return " / ".join(us[:3]) + (" +" if len(us) > 3 else ""), "USA"
+    return None
+
+
+def from_coawp_json(raw):
+    out = []
+    d = json.loads(raw)
+    d = d if isinstance(d, list) else d.get("listings", [])
+    for x in d:
+        title, majors = x.get("title", ""), x.get("majors") or []
+        if not ("mechanical_engineering" in majors or ("other_engineering" in majors and is_mech(title))):
+            continue
+        if not tokens(title):  # bare "Internship" titles say nothing about the work
+            continue
+        if NOT_MECH.search(title) or not summer_ok(x.get("terms") or []):
+            continue
+        if any(re.search(r"french", l, re.I) for l in x.get("languages") or []):
+            continue
+        p = place(x.get("locations") or [])
+        if not p or p[1] != "Canada":
+            continue
+        note = "Co-op" if x.get("type") == "co_op" else ""
+        out.append(make(x["company"], title, p[0], "Canada", [str(n) for n in x.get("lengths") or []],
+                        (x.get("posted") or "")[:10], x["apply_url"], NAMES["coawp"], note))
+    return out
+
+
+def from_canada_coop(raw):
+    out = []
+    d = json.loads(raw)
+    d = d if isinstance(d, list) else d.get("roles", [])
+    for x in d:
+        title = x.get("title", "")
+        if x.get("province") != "ON" or not is_mech(title):
+            continue
+        if x.get("field") in ("Software", "Data/AI", "Product/Design", "Business/Finance/Ops") or x.get("type") == "Junior":
+            continue
+        loc = x.get("city") or x.get("location") or "Ontario"
+        loc = loc if ONTARIO.search(loc) else f"{loc}, ON"
+        out.append(make(x["company"], title, loc, "Canada", [], x.get("posted") or "", x["url"], NAMES["canada-coop"]))
+    return out
+
+
+def from_tracker05(raw):
+    import csv, io
+    out = []
+    for x in csv.DictReader(io.StringIO(raw)):
+        title = x.get("title", "")
+        if x.get("season") != "Summer 2027" or x.get("sponsorship") == "citizens-only":
+            continue
+        if not is_mech(title) or not US_MECH.search(title):
+            continue
+        p = place([l.strip() for l in re.split(r";|\|", x.get("location") or "") if l.strip()])
+        if not p:
+            continue
+        note = "Posting says no visa sponsorship: check that a Canadian on a J-1 or TN can do it." if x.get("sponsorship") == "no-sponsorship" else ""
+        out.append(make(x["company"], title, p[0], p[1], [], (x.get("posted_at") or "")[:10], x["url"],
+                        NAMES["tracker05"], note))
+    return out
+
+
+def from_thebargon(raw):
+    out = []
+    for x in json.loads(raw).get("jobs", []):
+        title = x.get("title", "")
+        if x.get("status") == "closed" or x.get("term") not in ("2027", "unspecified") or not is_mech(title):
+            continue
+        if re.search(r"\b(fall|winter)\b", title, re.I) and not re.search(r"summer", title, re.I):
+            continue
+        p = place([l.strip() for l in re.split(r";", x.get("location") or "")])
+        if not p:
+            continue
+        out.append(make(x["companyName"], title, p[0], p[1], [], (x.get("postedAt") or "")[:10], x["url"], NAMES["thebargon"]))
+    return out
+
+
 def from_simplify(raw):
     out = []
     for x in json.loads(raw):
@@ -217,7 +334,9 @@ def main():
     seen = json.loads(seen_path.read_text()) if seen_path.exists() else {}
 
     found, ok = [], 0
-    for name, fn in (("coawp", from_coawp), ("simplify", from_simplify)):
+    fns = {"coawp": from_coawp_json, "coawp-eng": from_coawp, "canada-coop": from_canada_coop,
+           "simplify": from_simplify, "tracker05": from_tracker05, "thebargon": from_thebargon}
+    for name, fn in fns.items():
         try:
             rows = fn(fetch(SOURCES[name]))
             found += rows
@@ -232,6 +351,9 @@ def main():
     auto, ids = [], set()
     for j in found:
         if j["url"] in have_url or j["id"] in ids:
+            continue
+        # spring, fall or winter-only terms clash with school
+        if re.search(r"\b(spring|fall|winter)\b", j["role"], re.I) and not re.search(r"summer", j["role"], re.I):
             continue
         if any(same(j, c) for c in curated) or any(same(j, a) for a in auto):
             continue
@@ -252,6 +374,8 @@ def main():
 
     jobs = curated + auto
     try:
+        if os.environ.get("SKIP_REQS"):
+            raise RuntimeError("SKIP_REQS set")
         import reqs
         cache_path = DATA / "reqs.json"
         cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}

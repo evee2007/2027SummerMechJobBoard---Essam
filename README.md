@@ -21,7 +21,7 @@ Nothing personal is stored in this repo. Don't commit your resume or API key.
 
 ## Daily updates
 
-A GitHub Action (`.github/workflows/daily-update.yml`) runs every morning. `scripts/update.py` pulls Summer 2027 listings from the coawp Canadian Engineering Internships list and SimplifyJobs, keeps mechanical roles in Ontario and the US, skips anything already on the board, and rebuilds `index.html`. New roles get a blue "new" chip for a week; tick "New this week" to see only those.
+A GitHub Action (`.github/workflows/daily-update.yml`) runs every morning. `scripts/update.py` pulls Summer 2027 listings from six GitHub trackers (coawp Canadian Internships and Canadian Engineering Internships, Canada Co-op & Internships 2027, SimplifyJobs, Tracker05 Mechanical Engineering Internships and thebargon 2027 Mechanical Engineering Internships), keeps mechanical roles in Ontario and the US, skips anything already on the board, and rebuilds `index.html`. New roles get a blue "new" chip for a week; tick "New this week" to see only those.
 
 - `data/curated.json`: hand-picked roles (with notes, match ratings and year checks)
 - `data/auto.json`: roles found automatically, rewritten each run (closed postings drop off)

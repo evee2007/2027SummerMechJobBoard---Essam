@@ -12,7 +12,7 @@ import urllib.parse
 import urllib.request
 
 RECHECK_DAYS = 14
-MAX_PER_RUN = 250
+MAX_PER_RUN = 500
 MY_GRAD = 2030
 
 _YEAR = r"(?:3rd|4th|third|fourth|final|last|senior|penultimate)"
