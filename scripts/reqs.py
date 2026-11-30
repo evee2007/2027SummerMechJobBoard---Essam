@@ -48,8 +48,12 @@ def find_offterm(text, title=""):
     m = OFF_TERM.search(title)
     if m:
         return "title says " + m.group(0)
-    m = OFF_TERM.search(text)
-    return _snip(text, m) if m else ""
+    for m in OFF_TERM.finditer(text):
+        # "enrolled full-time in Fall 2027" / "returning to school in September" are school terms, not work terms
+        if re.search(r"enrol|return|back to (?:school|class)|graduat|resum|continu", text[max(0, m.start() - 50):m.start()], re.I):
+            continue
+        return _snip(text, m)
+    return ""
 
 
 def _get(url, accept="text/html,application/json"):
@@ -132,7 +136,8 @@ def find_requirement(text):
 def _snip(text, m):
     a = max(0, m.start() - 40)
     b = min(len(text), m.end() + 40)
-    s = text[a:b].strip()
+    s = re.sub(r'"\s*,\s*"\w+"\s*:\s*"|\{|\}|"', " ", text[a:b]).strip()
+    s = re.sub(r"\s+", " ", s)
     s = re.sub(r"^\S*\s", "", s) if a else s
     s = re.sub(r"\s\S*$", "", s) if b < len(text) else s
     return "…" + s + "…"
