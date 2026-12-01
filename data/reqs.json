@@ -249,6 +249,13 @@
   "hit": "",
   "read": false
  },
+ "https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Operations-Development-Student_10014331": {
+  "checked": "2026-12-01",
+  "error": "HTTP Error 429: Too Many Requests",
+  "gone": false,
+  "hit": "",
+  "read": false
+ },
  "https://brunswick.wd1.myworkdayjobs.com/search/job/Brownsburg-IN/Mercury-Marine--Industrial-Engineer-Intern_JR-051584": {
   "checked": "2026-11-30",
   "hit": "",
@@ -2003,6 +2010,12 @@
  },
  "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000162595159-process-engineering-operations-co-op": {
   "checked": "2026-11-30",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
+ "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164629149-process-engineering-co-op": {
+  "checked": "2026-12-01",
   "hit": "",
   "read": true,
   "term": ""
