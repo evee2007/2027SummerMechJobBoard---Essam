@@ -148,6 +148,8 @@ def check(jobs, cache):
     done = 0
     for j in jobs:
         url = j["url"]
+        if j.get("noread"):  # search pages and company homepages, not postings
+            continue
         c = cache.get(url)
         fresh = c and (today - dt.date.fromisoformat(c["checked"])).days < RECHECK_DAYS
         if not fresh and done < MAX_PER_RUN and not url.startswith(("https://jobs.magna.com/search", "https://wd3.myworkdaysite.com/en-US/recruiting/magna/Magna?")):

@@ -152,7 +152,8 @@ details.ai{margin-top:12px}details.ai summary{min-height:40px}
     <select id="country" aria-label="Country">
       <option value="">Canada and USA</option><option value="Canada">Canada only</option><option value="USA">USA only</option>
     </select>
-    <select id="cat" aria-label="Area"><option value="">All areas</option></select>
+    <select id="cat" aria-label="Area"><option value="">All areas</option>
+      <option value="__cold">✉ Cold-email targets</option></select>
     <label><input type="checkbox" id="nocoop" checked> Hide co-op roles</label>
     <label><input type="checkbox" id="best"> Best matches for my resume</label>
     <label><input type="checkbox" id="fresh"> New this week</label>
@@ -552,6 +553,7 @@ function card(j) {
   if (j.usp) m.append(el("span", "chip usp", "US citizens only (likely)"));
   if (noAI(j)) m.append(el("span", "chip usp", "⚠ says no AI"));
   if (isNew(j)) m.append(el("span", "chip new", "new " + j.added.slice(5)));
+  if (j.cold) m.append(el("span", "chip new", "✉ cold email"));
   if (j.pick === 1) m.append(el("span", "chip top", "★ top match"));
   if (j.pick === 2) m.append(el("span", "chip ok", "good match"));
   if (j.yr === "no") m.append(el("span", "chip usp", "needs 3rd year+"));
@@ -609,7 +611,7 @@ function render() {
   // applied jobs always show on the Applied tab, whatever the filters say
   const filt = tab !== "done";
   if (filt && country) rows = rows.filter(j => j.country === country);
-  if (filt && cat) rows = rows.filter(j => j.cat === cat);
+  if (filt && cat) rows = rows.filter(j => cat === "__cold" ? j.cold : j.cat === cat);
   if (filt && elig) rows = rows.filter(j => !j.usp);
   if (filt && best) rows = rows.filter(j => j.pick);
   if (filt && document.getElementById("fresh").checked) rows = rows.filter(isNew);
