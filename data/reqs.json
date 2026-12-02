@@ -174,6 +174,12 @@
   "read": true,
   "term": ""
  },
+ "https://apply.workable.com/j/809AF005B2": {
+  "checked": "2026-12-02",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
  "https://ats.rippling.com/omnis-corporation/jobs/c6a2ae56-59aa-4493-bc4b-5d555b21b9c9": {
   "checked": "2026-11-30",
   "hit": "…discipline, and a rising senior (graduating in 2027 or early 2028 [TBC]). · Hands-on 3D…",
@@ -246,6 +252,13 @@
   "checked": "2026-11-30",
   "error": "HTTP Error 404: Not Found",
   "gone": true,
+  "hit": "",
+  "read": false
+ },
+ "https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Engineering-Development-Student--4-or-8-month-_10014344": {
+  "checked": "2026-12-02",
+  "error": "HTTP Error 429: Too Many Requests",
+  "gone": false,
   "hit": "",
   "read": false
  },
@@ -2002,6 +2015,12 @@
   "read": true,
   "term": ""
  },
+ "https://jobs.smartrecruiters.com/Intuitive/744000164669499": {
+  "checked": "2026-12-02",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
  "https://jobs.smartrecruiters.com/RESPECInc/744000160722709": {
   "checked": "2026-11-30",
   "hit": "",
@@ -2352,6 +2371,12 @@
   "gone": false,
   "hit": "",
   "read": false
+ },
+ "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1": {
+  "checked": "2026-12-02",
+  "hit": "…an accredited university with plans to graduate in 2027 or 2028. Must be permanently…",
+  "read": true,
+  "term": ""
  },
  "https://saputo.wd5.myworkdayjobs.com/Saputo_External_Careers/job/Tavistock-ON/Intern--Maintenance-Attendant_JR68616": {
   "checked": "2026-11-30",
@@ -2745,6 +2770,13 @@
  },
  "https://www.tesla.com/careers/search/job/285779": {
   "checked": "2026-11-30",
+  "error": "HTTP Error 403: Forbidden",
+  "gone": false,
+  "hit": "",
+  "read": false
+ },
+ "https://www.tesla.com/careers/search/job/291709": {
+  "checked": "2026-12-02",
   "error": "HTTP Error 403: Forbidden",
   "gone": false,
   "hit": "",

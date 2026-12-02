@@ -22,22 +22,21 @@
   "added": "2026-12-01"
  },
  {
-  "id": "bruce-power-operations-development-intern-canada-location-not-stated",
+  "id": "bruce-power-engineering-development-intern-canada-location-not-stated",
   "company": "Bruce Power",
-  "role": "Operations Development, Intern",
+  "role": "Engineering Development, Intern",
   "loc": "Canada (location not stated)",
   "country": "Canada",
   "terms": [
    "4",
-   "8",
-   "12"
+   "8"
   ],
   "deadline": "",
   "posted": "2026-11-30",
-  "url": "https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Operations-Development-Student_10014331",
+  "url": "https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Engineering-Development-Student--4-or-8-month-_10014344",
   "check": false,
   "usp": false,
-  "cat": "Manufacturing",
+  "cat": "Design",
   "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
   "note": "Outside the GTA/Hamilton: you'd need to relocate.",
   "yr": "ok",
@@ -45,7 +44,31 @@
   "pick": 0,
   "pickwhy": "",
   "auto": true,
-  "added": "2026-12-01"
+  "added": "2026-12-02"
+ },
+ {
+  "id": "norfolk-county-fleet-and-facilities-intern-simcoe-on",
+  "company": "Norfolk County",
+  "role": "Fleet and Facilities, Intern",
+  "loc": "Simcoe, ON",
+  "country": "Canada",
+  "terms": [
+   "4"
+  ],
+  "deadline": "",
+  "posted": "2026-11-30",
+  "url": "https://apply.workable.com/j/809AF005B2",
+  "check": false,
+  "usp": false,
+  "cat": "Design",
+  "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
+  "note": "Outside the GTA/Hamilton: you'd need to relocate.",
+  "yr": "ok",
+  "yrwhy": "Found automatically: check the posting for year requirements.",
+  "pick": 0,
+  "pickwhy": "",
+  "auto": true,
+  "added": "2026-12-02"
  },
  {
   "id": "groupe-meloche-machining-intern-canada-location-not-stated",
@@ -480,31 +503,6 @@
   "pickwhy": "",
   "auto": true,
   "added": "2026-11-26"
- },
- {
-  "id": "geosyntec-consultants-water-and-wastewater-process-engineer-co-op-waterloo-on",
-  "company": "Geosyntec Consultants",
-  "role": "Water and Wastewater Process Engineer, Co-op",
-  "loc": "Waterloo, ON",
-  "country": "Canada",
-  "terms": [
-   "4",
-   "8"
-  ],
-  "deadline": "",
-  "posted": "2026-10-30",
-  "url": "https://canada-geosyntec.icims.com/jobs/5033/job",
-  "check": false,
-  "usp": false,
-  "cat": "Manufacturing",
-  "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
-  "note": "Co-op; Outside the GTA/Hamilton: you'd need to relocate.",
-  "yr": "ok",
-  "yrwhy": "Found automatically: check the posting for year requirements.",
-  "pick": 0,
-  "pickwhy": "",
-  "auto": true,
-  "added": "2026-11-30"
  },
  {
   "id": "cimco-refrigeration-automation-engineering-co-op-burlington-on",
@@ -1129,6 +1127,50 @@
   "pickwhy": "",
   "auto": true,
   "added": "2026-11-26"
+ },
+ {
+  "id": "sanofi-manufacturing-science-and-technology-intern-swiftwater-pa",
+  "company": "Sanofi",
+  "role": "Manufacturing Science and Technology Intern",
+  "loc": "Swiftwater, PA",
+  "country": "USA",
+  "terms": [],
+  "deadline": "",
+  "posted": "2026-12-01",
+  "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1",
+  "check": false,
+  "usp": false,
+  "cat": "Manufacturing",
+  "source": "GitHub list: SimplifyJobs Summer 2027 (auto)",
+  "note": "",
+  "yr": "ok",
+  "yrwhy": "Found automatically: check the posting for year requirements.",
+  "pick": 0,
+  "pickwhy": "",
+  "auto": true,
+  "added": "2026-12-02"
+ },
+ {
+  "id": "tesla-manufacturing-test-engineering-intern-houston-tx-fremont-ca-reno-nv",
+  "company": "Tesla",
+  "role": "Manufacturing Test Engineering Intern",
+  "loc": "Houston, TX / Fremont, CA / Reno, NV",
+  "country": "USA",
+  "terms": [],
+  "deadline": "",
+  "posted": "2026-12-01",
+  "url": "https://www.tesla.com/careers/search/job/291709",
+  "check": false,
+  "usp": false,
+  "cat": "Manufacturing",
+  "source": "GitHub list: SimplifyJobs Summer 2027 (auto)",
+  "note": "",
+  "yr": "ok",
+  "yrwhy": "Found automatically: check the posting for year requirements.",
+  "pick": 0,
+  "pickwhy": "",
+  "auto": true,
+  "added": "2026-12-02"
  },
  {
   "id": "fanatics-summer-2027-internship-industrial-engineering-intern-sunnyvale-tx",
@@ -7487,5 +7529,27 @@
   "pickwhy": "",
   "auto": true,
   "added": "2026-11-30"
+ },
+ {
+  "id": "intuitive-surgical-manufacturing-label-engineering-intern-sunnyvale-ca",
+  "company": "Intuitive Surgical",
+  "role": "Manufacturing & Label Engineering Intern",
+  "loc": "Sunnyvale, CA",
+  "country": "USA",
+  "terms": [],
+  "deadline": "",
+  "posted": "",
+  "url": "https://jobs.smartrecruiters.com/Intuitive/744000164669499",
+  "check": false,
+  "usp": false,
+  "cat": "Manufacturing",
+  "source": "GitHub list: thebargon 2027 Mechanical Engineering Internships (auto)",
+  "note": "",
+  "yr": "ok",
+  "yrwhy": "Found automatically: check the posting for year requirements.",
+  "pick": 0,
+  "pickwhy": "",
+  "auto": true,
+  "added": "2026-12-02"
  }
 ]
