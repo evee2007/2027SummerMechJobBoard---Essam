@@ -820,6 +820,12 @@
   "read": true,
   "term": ""
  },
+ "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100313": {
+  "checked": "2026-12-03",
+  "hit": "",
+  "read": false,
+  "term": ""
+ },
  "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/93468": {
   "checked": "2026-11-30",
   "hit": "",
@@ -1144,6 +1150,12 @@
   "gone": false,
   "hit": "",
   "read": false
+ },
+ "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-ON-MISSISSAUGA-P22M01--1801-Courtney-Park-Dr--P22M01-BLDG/Structural-Systems-Intern-12-Months-Starting-Fall-2027_01876358": {
+  "checked": "2026-12-03",
+  "hit": "",
+  "read": true,
+  "term": "…Systems Intern 12 Months Starting Fall 2027 Date Posted:…"
  },
  "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-CA-EL-SEGUNDO-E02--2002-E-El-Segundo-Blvd--BLDG-E02/Mechanical-Engineer-Intern-Summer-2027--Onsite-_01890290": {
   "checked": "2026-11-30",
@@ -1747,6 +1759,12 @@
   "read": true,
   "term": ""
  },
+ "https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009": {
+  "checked": "2026-12-03",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
  "https://job-boards.greenhouse.io/spaceium/jobs/4475285009": {
   "checked": "2026-11-30",
   "hit": "",
@@ -2035,6 +2053,12 @@
  },
  "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164629149-process-engineering-co-op": {
   "checked": "2026-12-01",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
+ "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164854277-project-engineering-co-op": {
+  "checked": "2026-12-03",
   "hit": "",
   "read": true,
   "term": ""
