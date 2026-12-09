@@ -838,6 +838,12 @@
   "read": false,
   "term": ""
  },
+ "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100443": {
+  "checked": "2026-12-09",
+  "hit": "",
+  "read": false,
+  "term": ""
+ },
  "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/93468": {
   "checked": "2026-11-30",
   "hit": "",
@@ -1323,6 +1329,12 @@
  },
  "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008571": {
   "checked": "2026-11-30",
+  "hit": "",
+  "read": false,
+  "term": ""
+ },
+ "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009141": {
+  "checked": "2026-12-09",
   "hit": "",
   "read": false,
   "term": ""
@@ -1951,6 +1963,12 @@
   "read": true,
   "term": ""
  },
+ "https://jobs.dayforcehcm.com/en-US/wmti/CANDIDATEPORTAL/jobs/269": {
+  "checked": "2026-12-09",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
  "https://jobs.generalcatalyst.com/companies/saronic-technologies-2/jobs/92745031-mechanical-engineer-intern-summer-2027": {
   "checked": "2026-11-30",
   "hit": "",
@@ -2000,6 +2018,12 @@
   "read": true,
   "term": ""
  },
+ "https://jobs.lever.co/kepler/0e996df4-b304-45e1-9ef5-c75a2a6710fa": {
+  "checked": "2026-12-09",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
  "https://jobs.lever.co/loftorbital/03f948ff-0767-4bb0-a13b-345321d63d71": {
   "checked": "2026-11-30",
   "error": "HTTP Error 404: Not Found",
@@ -2041,6 +2065,12 @@
  },
  "https://jobs.schaeffler.com/job/Stratford-Co-opIntern-Account-Executive-%28Aerospace%29-May-2027-16-months-ON-N4Z-1H3/1462378033/": {
   "checked": "2026-12-04",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
+ "https://jobs.schaeffler.com/job/Stratford-Co-opIntern-Quality-Assurance-%28Aerospace%29-May-2027-16-months-ON-N4Z-1H3/1464459433/": {
+  "checked": "2026-12-09",
   "hit": "",
   "read": true,
   "term": ""
