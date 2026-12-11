@@ -2075,6 +2075,30 @@
   "read": true,
   "term": ""
  },
+ "https://jobs.schaeffler.com/job/Stratford-Co-OpIntern-Production-Technology-Automotive-%28May-2027-16-months%29-ON-N4Z-1H3/1465284433/": {
+  "checked": "2026-12-11",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
+ "https://jobs.schaeffler.com/job/Stratford-Co-OpIntern-Quality-Assurance-Automotive-%28May-2027-16-months%29-ON-N4Z-1H3/1465284933/": {
+  "checked": "2026-12-11",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
+ "https://jobs.schaeffler.com/job/Stratford-Co-OpIntern-Schaeffler-Production-Systems-Automotive-%28May-2027-16-months%29-ON-N4Z-1H3/1465285133/": {
+  "checked": "2026-12-11",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
+ "https://jobs.schaeffler.com/job/Stratford-Co-OpIntern-Tool-Design-Automotive-%28May-2027-16-months%29-ON-N4Z-1H3/1465284533/": {
+  "checked": "2026-12-11",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
  "https://jobs.schaeffler.com/job/Stratford-Co-opIntern-Account-Executive-%28Aerospace%29-May-2027-16-months-ON-N4Z-1H3/1462378033/": {
   "checked": "2026-12-04",
   "hit": "",
@@ -2113,6 +2137,12 @@
  },
  "https://jobs.smartrecruiters.com/BoschGroup/744000155100809": {
   "checked": "2026-11-30",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
+ "https://jobs.smartrecruiters.com/CRB/744000166518579-process-engineer-intern-": {
+  "checked": "2026-12-11",
   "hit": "",
   "read": true,
   "term": ""
@@ -2476,6 +2506,13 @@
   "hit": "",
   "read": true,
   "term": ""
+ },
+ "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443": {
+  "checked": "2026-12-11",
+  "error": "HTTP Error 429: Too Many Requests",
+  "gone": false,
+  "hit": "",
+  "read": false
  },
  "https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Chambersburg-PA-17202/Industrial-Engineer-Intern--summer-2027-_R188911": {
   "checked": "2026-11-30",
