@@ -2514,6 +2514,12 @@
   "hit": "",
   "read": false
  },
+ "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1": {
+  "checked": "2026-12-13",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
  "https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Chambersburg-PA-17202/Industrial-Engineer-Intern--summer-2027-_R188911": {
   "checked": "2026-11-30",
   "error": "HTTP Error 403: Forbidden",
@@ -2607,6 +2613,13 @@
   "hit": "",
   "read": true,
   "term": ""
+ },
+ "https://slihrms.wd3.myworkdayjobs.com/Careers/job/CAONToronto191-The-West-Mall/Rail-Infrastructure-Student--Summer-2027-_R-170725": {
+  "checked": "2026-12-13",
+  "error": "HTTP Error 429: Too Many Requests",
+  "gone": false,
+  "hit": "",
+  "read": false
  },
  "https://slihrms.wd3.myworkdayjobs.com/Careers/job/CAONToronto415-Eastern-Ave/Co-op-Student---Construction--Winter-2027-_R-165126": {
   "checked": "2026-11-30",
