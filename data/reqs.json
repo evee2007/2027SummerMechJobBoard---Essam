@@ -203,6 +203,12 @@
   "read": true,
   "term": ""
  },
+ "https://ats.rippling.com/canada-rocket-company/jobs/ce3bbf39-c797-42fe-bc8b-874d4098ca7b": {
+  "checked": "2026-12-15",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
  "https://ats.rippling.com/omnis-corporation/jobs/c6a2ae56-59aa-4493-bc4b-5d555b21b9c9": {
   "checked": "2026-12-14",
   "hit": "",
@@ -434,6 +440,12 @@
   "gone": true,
   "hit": "",
   "read": false
+ },
+ "https://careers.halton.ca/job/10-Halton-Regional-Centre-Road-Ops-&-Maintenance-Co-op-Student-10/608140217/": {
+  "checked": "2026-12-15",
+  "hit": "",
+  "read": true,
+  "term": ""
  },
  "https://careers.jacobs.com/jobs/?keyword=Mechanical%20Engineering%20Intern%202027&location=Toronto": {
   "checked": "2026-12-14",
@@ -825,6 +837,12 @@
  },
  "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279257": {
   "checked": "2026-12-08",
+  "hit": "",
+  "read": false,
+  "term": ""
+ },
+ "https://ejia.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/107653": {
+  "checked": "2026-12-15",
   "hit": "",
   "read": false,
   "term": ""
@@ -2560,6 +2578,12 @@
   "hit": "",
   "read": true,
   "term": "…us! This 8 month co-op will start in January…"
+ },
+ "https://recruiting.ultipro.ca/PLI5100PLIT/JobBoard/39c1fc77-5771-4cd2-ba26-f8ec4d199ce3/OpportunityDetail?opportunityId=edcaf3d0-ea9b-429f-a07d-1cd77c93b7c3": {
+  "checked": "2026-12-15",
+  "hit": "",
+  "read": true,
+  "term": ""
  },
  "https://recruiting.ultipro.ca/TOR5001TIL/JobBoard/e678a0f7-e0b2-4463-ac62-4724c8730cfc/OpportunityDetail?opportunityId=04807b15-54b1-4e1f-958c-ee4a84bd467b": {
   "checked": "2026-11-30",

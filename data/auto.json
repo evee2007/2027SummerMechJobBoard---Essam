@@ -1,5 +1,54 @@
 [
  {
+  "id": "s-c-electric-company-lean-manufacturing-support-co-op-toronto-on",
+  "company": "S&C Electric Company",
+  "role": "Lean Manufacturing Support, Co-op",
+  "loc": "Toronto, ON",
+  "country": "Canada",
+  "terms": [
+   "4"
+  ],
+  "deadline": "",
+  "posted": "2026-12-14",
+  "url": "https://ejia.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/107653",
+  "check": false,
+  "usp": false,
+  "cat": "Manufacturing",
+  "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
+  "note": "Co-op",
+  "yr": "ok",
+  "yrwhy": "Found automatically: check the posting for year requirements.",
+  "pick": 0,
+  "pickwhy": "",
+  "auto": true,
+  "added": "2026-12-15"
+ },
+ {
+  "id": "pliteq-manufacturing-engineering-intern-ontario",
+  "company": "Pliteq",
+  "role": "Manufacturing Engineering, Intern",
+  "loc": "Ontario",
+  "country": "Canada",
+  "terms": [
+   "12",
+   "16"
+  ],
+  "deadline": "",
+  "posted": "2026-12-14",
+  "url": "https://recruiting.ultipro.ca/PLI5100PLIT/JobBoard/39c1fc77-5771-4cd2-ba26-f8ec4d199ce3/OpportunityDetail?opportunityId=edcaf3d0-ea9b-429f-a07d-1cd77c93b7c3",
+  "check": false,
+  "usp": false,
+  "cat": "Manufacturing",
+  "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
+  "note": "",
+  "yr": "ok",
+  "yrwhy": "Found automatically: check the posting for year requirements.",
+  "pick": 0,
+  "pickwhy": "",
+  "auto": true,
+  "added": "2026-12-15"
+ },
+ {
   "id": "ipex-project-engineering-co-op-canada-location-not-stated",
   "company": "IPEX",
   "role": "Project Engineering, Co-op",
@@ -290,6 +339,33 @@
   "added": "2026-12-09"
  },
  {
+  "id": "canada-rocket-company-engineering-mechanical-intern-toronto-on",
+  "company": "Canada Rocket Company",
+  "role": "Engineering – Mechanical, Intern",
+  "loc": "Toronto, ON",
+  "country": "Canada",
+  "terms": [
+   "4",
+   "8",
+   "12",
+   "16"
+  ],
+  "deadline": "",
+  "posted": "2026-12-06",
+  "url": "https://ats.rippling.com/canada-rocket-company/jobs/ce3bbf39-c797-42fe-bc8b-874d4098ca7b",
+  "check": false,
+  "usp": false,
+  "cat": "Aerospace",
+  "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
+  "note": "",
+  "yr": "ok",
+  "yrwhy": "Found automatically: check the posting for year requirements.",
+  "pick": 0,
+  "pickwhy": "",
+  "auto": true,
+  "added": "2026-12-15"
+ },
+ {
   "id": "give-and-go-prepared-foods-automation-intern-brampton-on",
   "company": "Give and Go Prepared Foods",
   "role": "Automation, Intern",
@@ -404,6 +480,31 @@
   "added": "2026-12-04"
  },
  {
+  "id": "bruce-power-engineering-development-intern-canada-location-not-stated",
+  "company": "Bruce Power",
+  "role": "Engineering Development, Intern",
+  "loc": "Canada (location not stated)",
+  "country": "Canada",
+  "terms": [
+   "4",
+   "8"
+  ],
+  "deadline": "",
+  "posted": "2026-11-30",
+  "url": "https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Engineering-Development-Student--4-or-8-month-_10014344",
+  "check": false,
+  "usp": false,
+  "cat": "Design",
+  "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
+  "note": "Outside the GTA/Hamilton: you'd need to relocate.",
+  "yr": "ok",
+  "yrwhy": "Found automatically: check the posting for year requirements.",
+  "pick": 0,
+  "pickwhy": "",
+  "auto": true,
+  "added": "2026-12-02"
+ },
+ {
   "id": "norfolk-county-fleet-and-facilities-intern-simcoe-on",
   "company": "Norfolk County",
   "role": "Fleet and Facilities, Intern",
@@ -475,6 +576,30 @@
   "pickwhy": "Auto-flagged: core mechanical role in the GTA/Hamilton. Read the posting to confirm.",
   "auto": true,
   "added": "2026-11-27"
+ },
+ {
+  "id": "halton-region-road-ops-maintenance-co-op-oakville-on",
+  "company": "Halton Region",
+  "role": "Road Ops & Maintenance, Co-op",
+  "loc": "Oakville, ON",
+  "country": "Canada",
+  "terms": [
+   "12"
+  ],
+  "deadline": "",
+  "posted": "2026-11-17",
+  "url": "https://careers.halton.ca/job/10-Halton-Regional-Centre-Road-Ops-&-Maintenance-Co-op-Student-10/608140217/",
+  "check": false,
+  "usp": false,
+  "cat": "Manufacturing",
+  "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
+  "note": "Co-op",
+  "yr": "ok",
+  "yrwhy": "Found automatically: check the posting for year requirements.",
+  "pick": 2,
+  "pickwhy": "Auto-flagged: core mechanical role in the GTA/Hamilton. Read the posting to confirm.",
+  "auto": true,
+  "added": "2026-12-15"
  },
  {
   "id": "rocket-lab-quality-engineering-intern-toronto-on",
@@ -952,28 +1077,6 @@
   "added": "2026-11-26"
  },
  {
-  "id": "tesla-systems-integration-engineering-intern-thermal-systems-palo-alto-ca",
-  "company": "Tesla",
-  "role": "Systems Integration Engineering Intern - Thermal Systems",
-  "loc": "Palo Alto, CA",
-  "country": "USA",
-  "terms": [],
-  "deadline": "",
-  "posted": "2026-10-05",
-  "url": "https://www.tesla.com/careers/search/job/285779",
-  "check": false,
-  "usp": false,
-  "cat": "Thermal",
-  "source": "GitHub list: SimplifyJobs Summer 2027 (auto)",
-  "note": "",
-  "yr": "ok",
-  "yrwhy": "Found automatically: check the posting for year requirements.",
-  "pick": 0,
-  "pickwhy": "",
-  "auto": true,
-  "added": "2026-11-26"
- },
- {
   "id": "enovation-controls-manufacturing-engineering-test-intern-tulsa-ok",
   "company": "Enovation Controls",
   "role": "Manufacturing Engineering Test Intern",
@@ -994,28 +1097,6 @@
   "pickwhy": "",
   "auto": true,
   "added": "2026-11-26"
- },
- {
-  "id": "tesla-manufacturing-test-engineering-intern-houston-tx-fremont-ca-reno-nv",
-  "company": "Tesla",
-  "role": "Manufacturing Test Engineering Intern",
-  "loc": "Houston, TX / Fremont, CA / Reno, NV",
-  "country": "USA",
-  "terms": [],
-  "deadline": "",
-  "posted": "2026-12-01",
-  "url": "https://www.tesla.com/careers/search/job/291709",
-  "check": false,
-  "usp": false,
-  "cat": "Manufacturing",
-  "source": "GitHub list: SimplifyJobs Summer 2027 (auto)",
-  "note": "",
-  "yr": "ok",
-  "yrwhy": "Found automatically: check the posting for year requirements.",
-  "pick": 0,
-  "pickwhy": "",
-  "auto": true,
-  "added": "2026-12-02"
  },
  {
   "id": "sk-hynix-ecc-design-engineering-intern-san-jose-ca",
