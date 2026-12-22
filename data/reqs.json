@@ -607,6 +607,13 @@
   "read": true,
   "term": ""
  },
+ "https://coawp.com/go/0c0abdb5-df9d-4f60-bd6d-7e7c83e9a50e?from=github-engineering": {
+  "checked": "2026-12-22",
+  "error": "HTTP Error 429: Too Many Requests",
+  "gone": false,
+  "hit": "",
+  "read": false
+ },
  "https://coawp.com/go/0e2d6c9c-8885-4eb8-a394-3787a38bfe43?from=github-engineering": {
   "checked": "2026-12-14",
   "hit": "",
@@ -724,6 +731,12 @@
  },
  "https://coawp.com/go/8f64bf59-cf48-4097-9f52-40216293f65c?from=github-engineering": {
   "checked": "2026-12-14",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
+ "https://coawp.com/go/afd0126a-cf45-4fb4-b30f-215d1a30f9ee?from=github-engineering": {
+  "checked": "2026-12-22",
   "hit": "",
   "read": true,
   "term": ""
@@ -2184,6 +2197,12 @@
   "read": true,
   "term": ""
  },
+ "https://jobs.opg.com/job/Bowmanville-Summer-2027-Skilled-Trades-Co-Op-Drafting-Darlington-ON-L1C-3Z8/609185617/": {
+  "checked": "2026-12-22",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
  "https://jobs.schaeffler.com/job/Stratford-Co-OpIntern-CAD-Engineering-Aerospace-%28May-2027-16-months%29-ON-N4Z-1H3/1464814533/": {
   "checked": "2026-12-10",
   "hit": "",
@@ -2315,6 +2334,20 @@
   "hit": "…your undergraduate degree and date of graduation as well as enrollment in an accredited university master's program for the fall 2027. Additional Information Our job…",
   "read": true,
   "term": ""
+ },
+ "https://johnsonelectric.wd3.myworkdayjobs.com/Career_JE/job/Canada-Mississauga/Jr-Engineering-Specialist--Co-op----Testing---Winter-Term--8-Months-_R00031818": {
+  "checked": "2026-12-22",
+  "error": "HTTP Error 429: Too Many Requests",
+  "gone": false,
+  "hit": "",
+  "read": false
+ },
+ "https://johnsonelectric.wd3.myworkdayjobs.com/Career_JE/job/Canada-Mississauga/Jr-Engineering-Specialist--Co-op--Materials_R00031812": {
+  "checked": "2026-12-22",
+  "error": "HTTP Error 429: Too Many Requests",
+  "gone": false,
+  "hit": "",
+  "read": false
  },
  "https://kiewitcareers.kiewit.com/job/Toronto-Equipment-Planner-Intern-Kiewit-Equipment-Services-Winter-2027-ON/1431912500/": {
   "checked": "2026-11-30",
