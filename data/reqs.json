@@ -55,6 +55,12 @@
   "hit": "",
   "read": false
  },
+ "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Mississauga-1-City-Centre-DCN/SC-E--Industry-X--Co-Op-Analyst---Canada---NAELFY2027_R00382467": {
+  "checked": "2026-12-23",
+  "hit": "…disciplines with an expected graduation date between December 2027 and August 2028 Innovative, with some…",
+  "read": true,
+  "term": ""
+ },
  "https://adient.wd3.myworkdayjobs.com/External/job/Plymouth-MI/Manufacturing-Intern_R-29532": {
   "checked": "2026-12-14",
   "error": "HTTP Error 429: Too Many Requests",
@@ -430,6 +436,24 @@
  "https://careers.atkinsrealis.com/en/jobs/engineering-student-mechanical-r-148170": {
   "checked": "2026-12-14",
   "hit": "",
+  "read": true,
+  "term": ""
+ },
+ "https://careers.celestica.com/job/Newmarket-Student-Intern%2C-Process-and-Manufacturing-Engineer-ON/1456226233/": {
+  "checked": "2026-12-23",
+  "hit": "…internship program and have completed their 3rd year of studies. This role is ideal for…",
+  "read": true,
+  "term": ""
+ },
+ "https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern%2C-Aerospace-and-Defense-Engineering-Associate-ON/1440660533/": {
+  "checked": "2026-12-23",
+  "hit": "…internship program, completing 3rd year in a 4-year program of Electrical,…",
+  "read": true,
+  "term": ""
+ },
+ "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Engineering-Organizational-Excellence-ON/1464426933/": {
+  "checked": "2026-12-23",
+  "hit": "…University Internship/Co-op program, completing 3rd year of an Engineering Program. ***As this…",
   "read": true,
   "term": ""
  },
@@ -1027,6 +1051,12 @@
   "read": false,
   "term": ""
  },
+ "https://emstech.bamboohr.com/careers/83": {
+  "checked": "2026-12-23",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
  "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Manufacturing-Engineering-Intern---Summer-2027_REQ-15835-1": {
   "checked": "2026-12-14",
   "error": "HTTP Error 429: Too Many Requests",
@@ -1269,6 +1299,13 @@
   "hit": "",
   "read": false
  },
+ "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-ON-MIDLAND-450--450-Leitz-Rd--BLDG-450/A-T-Co-op-Student_01878711": {
+  "checked": "2026-12-23",
+  "error": "HTTP Error 429: Too Many Requests",
+  "gone": false,
+  "hit": "",
+  "read": false
+ },
  "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/CA-ON-MISSISSAUGA-P22M01--1801-Courtney-Park-Dr--P22M01-BLDG/Structural-Systems-Intern-12-Months-Starting-Fall-2027_01876358": {
   "checked": "2026-12-03",
   "hit": "",
@@ -1435,7 +1472,7 @@
   "term": ""
  },
  "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009141": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-23",
   "hit": "",
   "read": false,
   "term": ""
@@ -2097,7 +2134,7 @@
   "term": ""
  },
  "https://jobs.dayforcehcm.com/en-US/wmti/CANDIDATEPORTAL/jobs/269": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-23",
   "hit": "",
   "read": true,
   "term": ""
@@ -2110,6 +2147,24 @@
  },
  "https://jobs.hatch.com/search/?q=Mechanical+Engineering+Student": {
   "checked": "2026-12-14",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
+ "https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineering-Intern-Service-Co-op-ON-L9H-0C5/1430126700/": {
+  "checked": "2026-12-23",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
+ "https://jobs.l3harris.com/job/Waterdown-Operations-NPI%2C-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1444689200/": {
+  "checked": "2026-12-23",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
+ "https://jobs.l3harris.com/job/Waterdown-Systems-Engineering-%28R&A%29-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1435257600/": {
+  "checked": "2026-12-23",
   "hit": "",
   "read": true,
   "term": ""
@@ -2158,6 +2213,12 @@
   "read": true,
   "term": ""
  },
+ "https://jobs.lever.co/kepler/5e0ef66e-59c3-48ba-9315-52f5c50fcd05": {
+  "checked": "2026-12-23",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
  "https://jobs.lever.co/loftorbital/03f948ff-0767-4bb0-a13b-345321d63d71": {
   "checked": "2026-12-14",
   "error": "HTTP Error 404: Not Found",
@@ -2194,6 +2255,24 @@
  "https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded": {
   "checked": "2026-12-14",
   "hit": "…engineering) Good academic standing Expected to graduate between Fall 2027 and Summer 2028, and enrolled at an…",
+  "read": true,
+  "term": ""
+ },
+ "https://jobs.lincolnelectric.com/job/Mississauga-Production-Engineering-Spring-2027-Internship-%28Mississauga%2C-Canada%29-ON-L5S-1N9/1457723733/": {
+  "checked": "2026-12-23",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
+ "https://jobs.lincolnelectric.com/job/Mississauga-Project-Engineering-Spring-2027-Internship-%28Mississauga%2C-Canada%29-ON-L5S-1N9/1456227033/": {
+  "checked": "2026-12-23",
+  "hit": "",
+  "read": true,
+  "term": ""
+ },
+ "https://jobs.lincolnelectric.com/job/Mississauga-Quotation-Engineering-Spring-2027-Internship-%28Mississauga%2C-Canada%29-ON-L5S-1N9/1456227133/": {
+  "checked": "2026-12-23",
+  "hit": "",
   "read": true,
   "term": ""
  },
@@ -2246,7 +2325,7 @@
   "term": ""
  },
  "https://jobs.schaeffler.com/job/Stratford-Co-opIntern-Quality-Assurance-%28Aerospace%29-May-2027-16-months-ON-N4Z-1H3/1464459433/": {
-  "checked": "2026-12-09",
+  "checked": "2026-12-23",
   "hit": "",
   "read": true,
   "term": ""
@@ -2835,6 +2914,19 @@
   "read": true,
   "term": ""
  },
+ "https://tcenergy.wd3.myworkdayjobs.com/CAREER_SITE_TC/job/Woodbridge-Ontario/Pipeline-Technician-Intern_JR-10977": {
+  "checked": "2026-12-23",
+  "error": "HTTP Error 429: Too Many Requests",
+  "gone": false,
+  "hit": "",
+  "read": false
+ },
+ "https://techinsights.applytojob.com/apply/ukjsdhXDr4": {
+  "checked": "2026-12-23",
+  "hit": "",
+  "read": true,
+  "term": "…Teardown Lab Co-op Student (Winter 2027) - TechInsights - Career Page…"
+ },
  "https://terrestrialenergy.bamboohr.com/careers/321": {
   "checked": "2026-12-18",
   "hit": "",
@@ -2899,6 +2991,13 @@
  "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Windom-MN/Manufacturing-Engineer-Intern---The-Toro-Company_JR17578": {
   "checked": "2026-12-14",
   "error": "HTTP Error 429: Too Many Requests",
+  "gone": false,
+  "hit": "",
+  "read": false
+ },
+ "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Toronto-Canada/Process-Engineering-Intern---Wet-Process---Summer-2027_R18899": {
+  "checked": "2026-12-23",
+  "error": "HTTP Error 403: Forbidden",
   "gone": false,
   "hit": "",
   "read": false
