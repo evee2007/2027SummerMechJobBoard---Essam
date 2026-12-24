@@ -73,31 +73,6 @@
   "added": "2026-12-23"
  },
  {
-  "id": "magellan-aerospace-operational-excellence-co-op-mississauga-on",
-  "company": "Magellan Aerospace",
-  "role": "Operational Excellence, Co-op",
-  "loc": "Mississauga, ON",
-  "country": "Canada",
-  "terms": [
-   "8",
-   "12"
-  ],
-  "deadline": "",
-  "posted": "2026-12-18",
-  "url": "https://careers.magellan.aero/job/Mississauga-Operational-Excellence-Co-op-Student-%288-12-month-term%29-ON-L4T-1A9/606381717/",
-  "check": false,
-  "usp": false,
-  "cat": "Aerospace",
-  "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
-  "note": "Co-op",
-  "yr": "ok",
-  "yrwhy": "Found automatically: check the posting for year requirements.",
-  "pick": 0,
-  "pickwhy": "",
-  "auto": true,
-  "added": "2026-12-16"
- },
- {
   "id": "accenture-analyst-industry-x-co-op-mississauga-on-toronto-on",
   "company": "Accenture",
   "role": "Analyst – Industry X, Co-op",
@@ -310,10 +285,10 @@
   "added": "2026-12-23"
  },
  {
-  "id": "rtx-pratt-whitney-collins-a-t-co-op-ontario",
+  "id": "rtx-pratt-whitney-collins-a-t-co-op-midland-on",
   "company": "RTX (Pratt & Whitney, Collins)",
   "role": "A&T, Co-op",
-  "loc": "Ontario",
+  "loc": "Midland, ON",
   "country": "Canada",
   "terms": [
    "8",
@@ -326,13 +301,13 @@
   "usp": false,
   "cat": "Design",
   "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
-  "note": "Co-op",
+  "note": "Co-op; Outside the GTA/Hamilton: you'd need to relocate.",
   "yr": "ok",
   "yrwhy": "Found automatically: check the posting for year requirements.",
   "pick": 0,
   "pickwhy": "",
   "auto": true,
-  "added": "2026-12-23"
+  "added": "2026-12-24"
  },
  {
   "id": "s-c-electric-company-lean-manufacturing-support-co-op-toronto-on",
@@ -953,28 +928,6 @@
   "added": "2026-11-30"
  },
  {
-  "id": "groupe-meloche-metrologist-calibration-intern-canada-location-not-stated",
-  "company": "Groupe Meloche",
-  "role": "Metrologist (Calibration), Intern",
-  "loc": "Canada (location not stated)",
-  "country": "Canada",
-  "terms": [],
-  "deadline": "",
-  "posted": "2026-11-12",
-  "url": "https://melocheinc.wd10.myworkdayjobs.com/emploismelocheinc/job/Valleyfield/Stagiaire-mtrologue--calibration-_JR100598",
-  "check": false,
-  "usp": false,
-  "cat": "Design",
-  "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
-  "note": "Outside the GTA/Hamilton: you'd need to relocate.",
-  "yr": "ok",
-  "yrwhy": "Found automatically: check the posting for year requirements.",
-  "pick": 0,
-  "pickwhy": "",
-  "auto": true,
-  "added": "2026-11-30"
- },
- {
   "id": "icf-energy-efficiency-intern-ottawa-on",
   "company": "ICF",
   "role": "Energy Efficiency, Intern",
@@ -1043,10 +996,10 @@
   "added": "2026-11-26"
  },
  {
-  "id": "atkinsr-alis-construction-co-op-canada-location-not-stated",
+  "id": "atkinsr-alis-construction-co-op-toronto-on",
   "company": "AtkinsRéalis",
   "role": "Construction, Co-op",
-  "loc": "Canada (location not stated)",
+  "loc": "Toronto, ON",
   "country": "Canada",
   "terms": [],
   "deadline": "",
@@ -1056,19 +1009,19 @@
   "usp": false,
   "cat": "Design",
   "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
-  "note": "Co-op; Outside the GTA/Hamilton: you'd need to relocate.",
+  "note": "Co-op",
   "yr": "ok",
   "yrwhy": "Found automatically: check the posting for year requirements.",
   "pick": 0,
   "pickwhy": "",
   "auto": true,
-  "added": "2026-11-30"
+  "added": "2026-12-24"
  },
  {
-  "id": "atkinsr-alis-rail-infrastructure-intern-canada-location-not-stated",
+  "id": "atkinsr-alis-rail-infrastructure-intern-toronto-on",
   "company": "AtkinsRéalis",
   "role": "Rail Infrastructure, Intern",
-  "loc": "Canada (location not stated)",
+  "loc": "Toronto, ON",
   "country": "Canada",
   "terms": [],
   "deadline": "",
@@ -1078,13 +1031,13 @@
   "usp": false,
   "cat": "Design",
   "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
-  "note": "Outside the GTA/Hamilton: you'd need to relocate.",
+  "note": "",
   "yr": "ok",
   "yrwhy": "Found automatically: check the posting for year requirements.",
   "pick": 0,
   "pickwhy": "",
   "auto": true,
-  "added": "2026-12-13"
+  "added": "2026-12-24"
  },
  {
   "id": "techinsights-teardown-lab-co-op-ottawa-on",
@@ -1202,10 +1155,10 @@
   "added": "2026-11-26"
  },
  {
-  "id": "atkinsr-alis-assembly-test-co-op-canada-location-not-stated",
+  "id": "atkinsr-alis-assembly-test-co-op-mississauga-on",
   "company": "AtkinsRéalis",
   "role": "Assembly & Test, Co-op",
-  "loc": "Canada (location not stated)",
+  "loc": "Mississauga, ON",
   "country": "Canada",
   "terms": [],
   "deadline": "",
@@ -1215,46 +1168,19 @@
   "usp": false,
   "cat": "Design",
   "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
-  "note": "Co-op; Outside the GTA/Hamilton: you'd need to relocate.",
+  "note": "Co-op",
   "yr": "ok",
   "yrwhy": "Found automatically: check the posting for year requirements.",
   "pick": 0,
   "pickwhy": "",
   "auto": true,
-  "added": "2026-11-30"
+  "added": "2026-12-24"
  },
  {
-  "id": "atkinsr-alis-mechanical-engineering-co-op-canada-location-not-stated",
-  "company": "AtkinsRéalis",
-  "role": "Mechanical Engineering, Co-op",
-  "loc": "Canada (location not stated)",
-  "country": "Canada",
-  "terms": [
-   "4",
-   "8",
-   "12",
-   "16"
-  ],
-  "deadline": "",
-  "posted": "2026-10-15",
-  "url": "https://slihrms.wd3.myworkdayjobs.com/Careers/job/CAONMississauga2251-Speakman-Drive/Mechanical-Engineering-Student---Winter-2027_R-166900",
-  "check": false,
-  "usp": false,
-  "cat": "Design",
-  "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
-  "note": "Co-op; Outside the GTA/Hamilton: you'd need to relocate.",
-  "yr": "ok",
-  "yrwhy": "Found automatically: check the posting for year requirements.",
-  "pick": 0,
-  "pickwhy": "",
-  "auto": true,
-  "added": "2026-11-30"
- },
- {
-  "id": "atkinsr-alis-quality-engineering-intern-canada-location-not-stated",
+  "id": "atkinsr-alis-quality-engineering-intern-mississauga-on",
   "company": "AtkinsRéalis",
   "role": "Quality Engineering, Intern",
-  "loc": "Canada (location not stated)",
+  "loc": "Mississauga, ON",
   "country": "Canada",
   "terms": [
    "4",
@@ -1269,13 +1195,13 @@
   "usp": false,
   "cat": "Manufacturing",
   "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
-  "note": "Outside the GTA/Hamilton: you'd need to relocate.",
+  "note": "",
   "yr": "ok",
   "yrwhy": "Found automatically: check the posting for year requirements.",
   "pick": 0,
   "pickwhy": "",
   "auto": true,
-  "added": "2026-11-30"
+  "added": "2026-12-24"
  },
  {
   "id": "l3harris-manufacturing-engineering-service-co-op-waterdown-on",
