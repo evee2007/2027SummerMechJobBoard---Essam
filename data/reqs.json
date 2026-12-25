@@ -2295,28 +2295,32 @@
   "term": ""
  },
  "https://jobs.schaeffler.com/job/Stratford-Co-OpIntern-Production-Technology-Automotive-%28May-2027-16-months%29-ON-N4Z-1H3/1465284433/": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-25",
+  "error": "<urlopen error timed out>",
+  "gone": false,
   "hit": "",
-  "read": true,
-  "term": ""
+  "read": false
  },
  "https://jobs.schaeffler.com/job/Stratford-Co-OpIntern-Quality-Assurance-Automotive-%28May-2027-16-months%29-ON-N4Z-1H3/1465284933/": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-25",
+  "error": "<urlopen error timed out>",
+  "gone": false,
   "hit": "",
-  "read": true,
-  "term": ""
+  "read": false
  },
  "https://jobs.schaeffler.com/job/Stratford-Co-OpIntern-Schaeffler-Production-Systems-Automotive-%28May-2027-16-months%29-ON-N4Z-1H3/1465285133/": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-25",
+  "error": "<urlopen error timed out>",
+  "gone": false,
   "hit": "",
-  "read": true,
-  "term": ""
+  "read": false
  },
  "https://jobs.schaeffler.com/job/Stratford-Co-OpIntern-Tool-Design-Automotive-%28May-2027-16-months%29-ON-N4Z-1H3/1465284533/": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-25",
+  "error": "<urlopen error timed out>",
+  "gone": false,
   "hit": "",
-  "read": true,
-  "term": ""
+  "read": false
  },
  "https://jobs.schaeffler.com/job/Stratford-Co-opIntern-Account-Executive-%28Aerospace%29-May-2027-16-months-ON-N4Z-1H3/1462378033/": {
   "checked": "2026-12-18",
@@ -2361,7 +2365,7 @@
   "term": ""
  },
  "https://jobs.smartrecruiters.com/CRB/744000166518579-process-engineer-intern-": {
-  "checked": "2026-12-11",
+  "checked": "2026-12-25",
   "hit": "",
   "read": true,
   "term": ""
