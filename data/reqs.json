@@ -644,6 +644,13 @@
   "read": true,
   "term": ""
  },
+ "https://coawp.com/go/0ee136c0-5bba-4871-aa9e-4df102a882d8?from=github-engineering": {
+  "checked": "2026-12-26",
+  "error": "HTTP Error 429: Too Many Requests",
+  "gone": false,
+  "hit": "",
+  "read": false
+ },
  "https://coawp.com/go/1acf4cb1-b168-4781-886d-74179eaba511?from=github-engineering": {
   "checked": "2026-12-14",
   "hit": "",
@@ -1245,6 +1252,13 @@
  },
  "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Charleroi-USA/GE-Vernova-Manufacturing-Process-Engineer-Intern---Summer-2027_R5053285-1": {
   "checked": "2026-12-14",
+  "error": "HTTP Error 429: Too Many Requests",
+  "gone": false,
+  "hit": "",
+  "read": false
+ },
+ "https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/CA--ON--Toronto---25-King-Street-West/Intern--Mechanical-Designer_6606": {
+  "checked": "2026-12-26",
   "error": "HTTP Error 429: Too Many Requests",
   "gone": false,
   "hit": "",
@@ -2849,6 +2863,12 @@
   "gone": false,
   "hit": "",
   "read": false
+ },
+ "https://siemens.avature.net/en_US/externaljobs/JobDetail/519896": {
+  "checked": "2026-12-26",
+  "hit": "…or future sponsorship by the company Graduating 2028, or l ater Hybrid role in Detroit, MI…",
+  "read": true,
+  "term": ""
  },
  "https://slihrms.wd3.myworkdayjobs.com/Careers/job/CAONMississauga2251-Speakman-Drive/Assembly---Test-Co-op-Student---Winter-2027_R-167215": {
   "checked": "2026-12-14",
