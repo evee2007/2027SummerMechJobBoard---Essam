@@ -2785,10 +2785,11 @@
   "read": false
  },
  "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-27",
+  "error": "HTTP Error 429: Too Many Requests",
+  "gone": false,
   "hit": "",
-  "read": true,
-  "term": ""
+  "read": false
  },
  "https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Chambersburg-PA-17202/Industrial-Engineer-Intern--summer-2027-_R188911": {
   "checked": "2026-12-14",
@@ -2898,7 +2899,7 @@
   "term": ""
  },
  "https://slihrms.wd3.myworkdayjobs.com/Careers/job/CAONToronto191-The-West-Mall/Rail-Infrastructure-Student--Summer-2027-_R-170725": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-27",
   "error": "HTTP Error 429: Too Many Requests",
   "gone": false,
   "hit": "",
@@ -3022,6 +3023,13 @@
  "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Toronto-Canada/Process-Engineering-Intern---Wet-Process---Summer-2027_R18899": {
   "checked": "2026-12-23",
   "error": "HTTP Error 403: Forbidden",
+  "gone": false,
+  "hit": "",
+  "read": false
+ },
+ "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Toronto-Canada/Quality-Engineering-Intern_R18900": {
+  "checked": "2026-12-27",
+  "error": "HTTP Error 429: Too Many Requests",
   "gone": false,
   "hit": "",
   "read": false
