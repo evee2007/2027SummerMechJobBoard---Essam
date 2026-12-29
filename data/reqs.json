@@ -482,7 +482,7 @@
   "read": false
  },
  "https://careers.halton.ca/job/10-Halton-Regional-Centre-Road-Ops-&-Maintenance-Co-op-Student-10/608140217/": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-29",
   "hit": "",
   "read": true,
   "term": ""
@@ -815,6 +815,13 @@
   "read": true,
   "term": ""
  },
+ "https://coawp.com/go/c8341c9e-2478-4320-9fb0-f77f9c6b5189?from=github-engineering": {
+  "checked": "2026-12-29",
+  "error": "HTTP Error 429: Too Many Requests",
+  "gone": false,
+  "hit": "",
+  "read": false
+ },
  "https://coawp.com/go/d279618f-4825-4bbf-8dfe-ac42aee3e791?from=github-engineering": {
   "checked": "2026-12-28",
   "hit": "",
@@ -915,7 +922,7 @@
   "term": ""
  },
  "https://ejia.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/107653": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-29",
   "hit": "",
   "read": false,
   "term": ""
@@ -2772,7 +2779,7 @@
   "term": "…us! This 8 month co-op will start in January…"
  },
  "https://recruiting.ultipro.ca/PLI5100PLIT/JobBoard/39c1fc77-5771-4cd2-ba26-f8ec4d199ce3/OpportunityDetail?opportunityId=edcaf3d0-ea9b-429f-a07d-1cd77c93b7c3": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-29",
   "hit": "",
   "read": true,
   "term": ""

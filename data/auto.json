@@ -361,30 +361,6 @@
   "added": "2026-12-15"
  },
  {
-  "id": "johnson-electric-engineering-specialist-testing-co-op-mississauga-on",
-  "company": "Johnson Electric",
-  "role": "Engineering Specialist – Testing, Co-op",
-  "loc": "Mississauga, ON",
-  "country": "Canada",
-  "terms": [
-   "8"
-  ],
-  "deadline": "",
-  "posted": "2026-12-13",
-  "url": "https://johnsonelectric.wd3.myworkdayjobs.com/Career_JE/job/Canada-Mississauga/Jr-Engineering-Specialist--Co-op----Testing---Winter-Term--8-Months-_R00031818",
-  "check": false,
-  "usp": false,
-  "cat": "Design",
-  "source": "GitHub list: coawp Canadian Internships 2027 (auto)",
-  "note": "Co-op",
-  "yr": "ok",
-  "yrwhy": "Found automatically: check the posting for year requirements.",
-  "pick": 0,
-  "pickwhy": "",
-  "auto": true,
-  "added": "2026-12-22"
- },
- {
   "id": "global-infrastructure-mechanical-designer-intern-toronto-on",
   "company": "Global Infrastructure",
   "role": "Mechanical Designer, Intern",
@@ -1371,6 +1347,28 @@
   "pickwhy": "",
   "auto": true,
   "added": "2026-12-26"
+ },
+ {
+  "id": "global-infrastructure-engineering-designer-rail-transit-intern-toronto-on",
+  "company": "Global Infrastructure",
+  "role": "Engineering Designer – Rail + Transit, Intern",
+  "loc": "Toronto, ON",
+  "country": "Canada",
+  "terms": [],
+  "deadline": "",
+  "posted": "",
+  "url": "https://coawp.com/go/c8341c9e-2478-4320-9fb0-f77f9c6b5189?from=github-engineering",
+  "check": false,
+  "usp": false,
+  "cat": "Design",
+  "source": "GitHub list: coawp Canadian Engineering Internships 2027 (auto)",
+  "note": "",
+  "yr": "ok",
+  "yrwhy": "Found automatically: check the posting for year requirements.",
+  "pick": 0,
+  "pickwhy": "",
+  "auto": true,
+  "added": "2026-12-29"
  },
  {
   "id": "semtech-quality-engineering-co-op-burlington-on",
