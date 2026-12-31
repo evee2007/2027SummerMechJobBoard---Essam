@@ -1758,7 +1758,7 @@
   "read": false
  },
  "https://job-boards.greenhouse.io/amperesand/jobs/4557421009": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-31",
   "hit": "",
   "read": true,
   "term": "…: Reliability Engineering Internship Spring 2027 Amperesand ,…"
@@ -1973,7 +1973,7 @@
   "term": ""
  },
  "https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-31",
   "hit": "",
   "read": true,
   "term": ""
@@ -2027,7 +2027,7 @@
   "term": ""
  },
  "https://jobs.ashbyhq.com/rivianvw.tech/e05c3bd0-caf9-45c0-98e4-c8944eaf5ac7/application?embed=true": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-31",
   "hit": "",
   "read": true,
   "term": ""
@@ -2861,10 +2861,11 @@
   "term": ""
  },
  "https://saputo.wd5.myworkdayjobs.com/Saputo_External_Careers/job/Tavistock-ON/Intern--Maintenance-and-Reliability_JR68558": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-31",
+  "error": "HTTP Error 429: Too Many Requests",
+  "gone": false,
   "hit": "",
-  "read": true,
-  "term": ""
+  "read": false
  },
  "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Mechanical-Engineering-Intern-Summer-2027_REQ-1000052017": {
   "checked": "2026-12-28",
@@ -3257,7 +3258,7 @@
   "term": ""
  },
  "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Milton-Ontario-CA/Manufacturing-Execution-Systems--MES--Co-Op---Starting-in-September_R00252658": {
-  "checked": "2026-11-30",
+  "checked": "2026-12-31",
   "hit": "",
   "read": true,
   "term": "…Execution Systems (MES) Co-Op - Starting in September Job descriptions…"
